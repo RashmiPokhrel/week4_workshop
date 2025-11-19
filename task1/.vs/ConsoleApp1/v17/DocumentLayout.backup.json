@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6285A8F-5FAA-42AC-B992-49CF9C602098}|..\\task4\\task4.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\task4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F8F9D3-21C7-4BCC-B071-10EBBEF0D66E}|..\\task5\\task5.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\task5\\daytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F8F9D3-21C7-4BCC-B071-10EBBEF0D66E}|..\\task5\\task5.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\task5\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6285A8F-5FAA-42AC-B992-49CF9C602098}|..\\task4\\task4.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\task4\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792DD4F4-9889-413B-9AE8-E326CFEF5167}|..\\task3\\task3.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\task3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{792DD4F4-9889-413B-9AE8-E326CFEF5167}|..\\task3\\task3.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\task3\\parameterdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07F8F9D3-21C7-4BCC-B071-10EBBEF0D66E}|..\\task5\\task5.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F75A743-6DB2-4F42-8548-90901D0B2F31}|..\\task2\\task2.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F75A743-6DB2-4F42-8548-90901D0B2F31}|..\\task2\\task2.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\task2\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49E384DC-0C8C-4070-B5E8-F1B9DCC1926F}|ConsoleApp1.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49E384DC-0C8C-4070-B5E8-F1B9DCC1926F}|ConsoleApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49E384DC-0C8C-4070-B5E8-F1B9DCC1926F}|ConsoleApp1.csproj|c:\\users\\dell\\onedrive\\desktop\\year-3\\aplication devlopment\\workshop4\\consoleapp1\\task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49E384DC-0C8C-4070-B5E8-F1B9DCC1926F}|ConsoleApp1.csproj|solutionrelative:task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "daytype.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task5\\daytype.cs",
+              "RelativeDocumentMoniker": "..\\task5\\daytype.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task5\\daytype.cs",
+              "RelativeToolTip": "..\\task5\\daytype.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:19:54.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "book.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task5\\book.cs",
+              "RelativeDocumentMoniker": "..\\task5\\book.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task5\\book.cs",
+              "RelativeToolTip": "..\\task5\\book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:19:42.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "player.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task4\\player.cs",
+              "RelativeDocumentMoniker": "..\\task4\\player.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task4\\player.cs",
+              "RelativeToolTip": "..\\task4\\player.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:18:27.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ParameterDemo.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task3\\ParameterDemo.cs",
+              "RelativeDocumentMoniker": "..\\task3\\ParameterDemo.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task3\\ParameterDemo.cs",
+              "RelativeToolTip": "..\\task3\\ParameterDemo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T14:17:51.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task5\\Program.cs",
+              "RelativeDocumentMoniker": "..\\task5\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task5\\Program.cs",
+              "RelativeToolTip": "..\\task5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:33:16.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task4\\Program.cs",
+              "RelativeDocumentMoniker": "..\\task4\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task4\\Program.cs",
+              "RelativeToolTip": "..\\task4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:33:01.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\task3\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task3\\Program.cs",
+              "RelativeToolTip": "..\\task3\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:32:46.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task2\\calculator.cs",
+              "RelativeDocumentMoniker": "..\\task2\\calculator.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task2\\calculator.cs",
+              "RelativeToolTip": "..\\task2\\calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:31:21.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\task2\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\task2\\Program.cs",
+              "RelativeToolTip": "..\\task2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:30:56.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "task1.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\ConsoleApp1\\task1.cs",
+              "RelativeDocumentMoniker": "task1.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\ConsoleApp1\\task1.cs",
+              "RelativeToolTip": "task1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:28:31.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\OneDrive\\Desktop\\Year-3\\Aplication Devlopment\\Workshop4\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:27:22.92Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
